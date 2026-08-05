@@ -1,11 +1,7 @@
 # Pong
 
-Java project.
+Consolidated collection. Subfolders:
 
-## Overview
-
-_Add a short description of what this project does._
-
-## Getting Started
-
-_Add setup / run instructions here._
+- PongBall/
+- PongPaddle/
+- PongScore/
