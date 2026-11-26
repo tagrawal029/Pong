@@ -1,11 +1,11 @@
 # Pong
 
-Classic Pong game with ball physics, paddle controls, and score tracking.
+The core classes for a Pong game in Java, written as a class project. Each piece of the game is its own class.
 
-## Overview
-A recreation of the classic Pong arcade game, split into modular components for the ball, paddle, and scoring system.
+| File | What it does |
+|---|---|
+| `PongBall.java` | Tracks the ball's position and speed, moves it each frame, and bounces it off walls and paddles. |
+| `PongPaddle.java` | A paddle with a position and size that moves up and down, with getters for its edges for collision checks. |
+| `PongScore.java` | Keeps track of a player's score. |
 
-## Contents
-- `PongBall/` - ball movement and collision physics
-- `PongPaddle/` - paddle controls
-- `PongScore/` - score tracking logic
+The folders `PongBall/`, `PongPaddle/` and `PongScore/` hold copies of the same classes.
